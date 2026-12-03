@@ -1,0 +1,209 @@
+:root {
+  --global-bg: linear-gradient(180deg, #fffafc 0%, #fffdfd 100%);
+  --card-bg: rgba(255, 255, 255, 0.88);
+  --card-box-shadow: 0 14px 36px rgba(120, 100, 120, 0.08);
+  --card-hover-box-shadow: 0 18px 44px rgba(120, 100, 120, 0.12);
+  --font-color: #4f4652;
+  --card-meta: #8f8592;
+  --text-highlight-color: #332b36;
+  --blockquote-color: #6f6470;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#page-header.nav-fixed #nav,
+#page-header.not-top-img #nav {
+  backdrop-filter: saturate(140%) blur(14px);
+  background: rgba(255, 250, 252, 0.78);
+}
+
+#nav .site-name,
+#nav .menus_items .menus_item > a,
+#nav #toggle-menu,
+#nav .site-page {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.layout {
+  max-width: 1240px;
+}
+
+@media screen and (min-width: 1440px) {
+  html:not(.hide-aside) body:not(.read-mode) #body-wrap.post > #content-inner:not(.hide-aside) {
+    max-width: 1800px;
+    padding-inline: clamp(28px, 3vw, 56px);
+    column-gap: 24px;
+  }
+
+  html:not(.hide-aside) body:not(.read-mode) #body-wrap.post > #content-inner:not(.hide-aside) > #post {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  html:not(.hide-aside) body:not(.read-mode) #body-wrap.post > #content-inner:not(.hide-aside) > #aside-content {
+    flex: 0 0 min(26%, 420px);
+    padding-inline: 0;
+  }
+}
+
+#recent-posts > .recent-post-item,
+#aside-content .card-widget,
+#post,
+#page {
+  border: 1px solid rgba(226, 214, 222, 0.7);
+  border-radius: 20px;
+}
+
+#recent-posts > .recent-post-item {
+  margin-bottom: 28px;
+}
+
+#recent-posts > .recent-post-item > .recent-post-info {
+  padding-top: 34px;
+  padding-bottom: 30px;
+}
+
+#recent-posts > .recent-post-item .article-title {
+  font-size: clamp(1.42rem, 1.1rem + 0.7vw, 1.78rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+#recent-posts > .recent-post-item .content {
+  margin-top: 12px;
+  color: #625865;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+#aside-content .card-widget {
+  padding: 22px 24px;
+}
+
+#aside-content .item-headline {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #5b4f5d;
+}
+
+#aside-content .card-info .author-info-name {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+#aside-content .card-info .author-info-description,
+#aside-content .aside-list > .aside-list-item .content > time,
+#aside-content .aside-list > .aside-list-item .content > .name {
+  color: #8f8592;
+}
+
+#article-container {
+  color: #524855;
+}
+
+#article-container h1,
+#article-container h2,
+#article-container h3,
+#article-container h4 {
+  color: #352d38;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+#article-container h1 {
+  font-size: clamp(2rem, 1.7rem + 0.8vw, 2.5rem);
+  margin-top: 0.4em;
+}
+
+#article-container h2 {
+  font-size: clamp(1.55rem, 1.35rem + 0.45vw, 1.9rem);
+  margin-top: 1.8em;
+}
+
+#article-container h3 {
+  font-size: 1.3rem;
+  margin-top: 1.5em;
+}
+
+#article-container p,
+#article-container li {
+  font-size: 1.06rem;
+  line-height: 2;
+}
+
+#article-container p {
+  margin-bottom: 1.05rem;
+}
+
+#article-container ul,
+#article-container ol {
+  padding-left: 1.45rem;
+}
+
+#article-container blockquote {
+  margin: 1.4rem 0;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid rgba(222, 164, 164, 0.95);
+  border-radius: 0 16px 16px 0;
+  background: rgba(255, 235, 239, 0.56);
+}
+
+#article-container code {
+  font-size: 0.95em;
+}
+
+#article-container img,
+#post .post-copyright,
+#pagination .pagination-post,
+#pagination .pagination-related {
+  border-radius: 18px;
+}
+
+#post {
+  padding: 2.2rem 2.4rem;
+}
+
+#post-info .post-title {
+  font-size: clamp(2rem, 1.7rem + 1vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+#post-info .post-meta,
+#post .post-meta,
+#post .article-meta-wrap {
+  font-size: 0.95rem;
+}
+
+#page,
+#post {
+  backdrop-filter: blur(14px);
+}
+
+@media screen and (max-width: 900px) {
+  .layout {
+    width: calc(100% - 28px);
+  }
+
+  #post,
+  #page {
+    padding: 1.4rem 1.1rem;
+    border-radius: 16px;
+  }
+
+  #recent-posts > .recent-post-item > .recent-post-info {
+    padding: 24px 20px 26px;
+  }
+
+  #article-container p,
+  #article-container li {
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+}
