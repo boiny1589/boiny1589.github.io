@@ -29,6 +29,13 @@ body {
   letter-spacing: 0.02em;
 }
 
+#page-header.full_page #site-subtitle {
+  margin-top: 4px;
+  color: #fff3f7;
+  font-size: clamp(1rem, 0.92rem + 0.35vw, 1.25rem);
+  text-shadow: 0 2px 8px rgba(17, 24, 38, 0.85);
+}
+
 .layout {
   max-width: 1240px;
 }
@@ -51,7 +58,7 @@ body {
   }
 }
 
-#recent-posts > .recent-post-item,
+#recent-posts .recent-post-items > .recent-post-item,
 #aside-content .card-widget,
 #post,
 #page {
@@ -59,26 +66,34 @@ body {
   border-radius: 20px;
 }
 
-#recent-posts > .recent-post-item {
-  margin-bottom: 28px;
+#recent-posts .recent-post-item:has(> .recent-post-info.no-cover) {
+  height: auto;
 }
 
-#recent-posts > .recent-post-item > .recent-post-info {
-  padding-top: 34px;
-  padding-bottom: 30px;
+#recent-posts .recent-post-item > .recent-post-info.no-cover {
+  padding: 24px clamp(20px, 3vw, 36px);
 }
 
-#recent-posts > .recent-post-item .article-title {
+#recent-posts .recent-post-info > .article-title {
   font-size: clamp(1.42rem, 1.1rem + 0.7vw, 1.78rem);
   font-weight: 700;
   letter-spacing: 0.01em;
 }
 
-#recent-posts > .recent-post-item .content {
-  margin-top: 12px;
-  color: #625865;
+#recent-posts .recent-post-info > .content {
+  margin-top: 8px;
+  color: var(--font-color);
   font-size: 1rem;
-  line-height: 1.9;
+  line-height: 1.75;
+}
+
+[data-theme="light"] #recent-posts .article-meta-wrap {
+  --card-meta: #766b79;
+}
+
+[data-theme="light"] #card-info-btn,
+[data-theme="light"] #rightside {
+  --btn-color: #542e40;
 }
 
 #aside-content .card-widget {
@@ -195,10 +210,6 @@ body {
   #page {
     padding: 1.4rem 1.1rem;
     border-radius: 16px;
-  }
-
-  #recent-posts > .recent-post-item > .recent-post-info {
-    padding: 24px 20px 26px;
   }
 
   #article-container p,
